@@ -2,7 +2,7 @@
 
 <img src="assets/branding/sujicraft-icon-joinery.png" alt="Sujicraft：コードの括弧と継ぎ手を組み合わせたアイコン" width="160" />
 
-Sujicraft（スジクラフト）は、AIコーディングエージェント向けに、設計・実装・コミットメッセージ・レビューの判断基準をまとめた個人用スキル集。「筋の通った」設計・実装・レビューを目指す。複数の実行環境で使える構成にし、会話と実例を通じて育てる。
+Sujicraft（スジクラフト）は、AIコーディングエージェント向けに、設計・実装・技術文書・コミットメッセージ・レビューの判断基準をまとめた個人用スキル集。「筋の通った」設計・実装・レビューを目指す。複数の実行環境で使える構成にし、会話と実例を通じて育てる。
 
 Ponytailのように、作業ごとの具体的なルールは `skills/`、競合時の優先順位を含む共通の意思決定原則は `shared/` に置く。実行環境ごとのアダプターは必要最小限にする。
 
@@ -13,7 +13,7 @@ Ponytailのように、作業ごとの具体的なルールは `skills/`、競�
 - [commit-message](skills/commit-message/SKILL.md)：変更の前提・内容・結果を伝えるコミットメッセージの作成とレビュー
 - [engineering-review](skills/engineering-review/SKILL.md)：コード・設計のレビュー
 - [ui-design-review](skills/ui-design-review/SKILL.md)：UIの新規作成・変更時と明示的な依頼時のデザインレビュー（情報構成・視線誘導・ユーザーフロー・見た目・アクセシビリティ）
-- [document-review](skills/document-review/SKILL.md)：ドキュメントのレビュー・整理・校正
+- [document-review](skills/document-review/SKILL.md)：技術文書の執筆・校正と、作成・更新後のレビュー
 - [plugin-maintenance](skills/plugin-maintenance/SKILL.md)：Sujicraft自身のSKILL・設定・配布・版管理
 
 ## Codexへの導入
