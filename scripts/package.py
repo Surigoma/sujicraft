@@ -68,7 +68,6 @@ def validate(root):
         check(len(match[2]) <= 1024, f"Description too long: {skill}")
     for doc in root.rglob("*.md"):
         text = doc.read_text(encoding="utf-8")
-        check(len(text.splitlines()) <= 300, f"Over 300 lines: {doc}")
         check("\ufffd" not in text, f"Invalid encoding: {doc}")
         for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", text):
             if target.startswith(("https://", "http://", "#")):

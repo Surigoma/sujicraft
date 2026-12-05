@@ -1,6 +1,6 @@
 ---
 name: plugin-maintenance
-description: Sujicraftプラグイン自身のSKILL、共通原則、マニフェスト、配布設定、ブランド資産、検証、版管理を追加・更新する。Sujicraftを使って他のプロジェクトを変更する作業には使用しない。
+description: Sujicraft自体のスキル・共通原則・マニフェスト・配布を保守する。
 ---
 
 # Sujicraftプラグインのメンテナンス

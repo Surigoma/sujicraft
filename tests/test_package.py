@@ -26,6 +26,10 @@ def main():
             zipped.extractall(temp)
         moved = Path(temp) / manifest["name"]
         package.validate(moved)
+        long_document = moved / "long-document.md"
+        long_document.write_text("# Long document\n" + "- Detail\n" * 300, encoding="utf-8")
+        package.validate(moved)
+        print("PASS: Markdown over 300 lines validates")
         grok_catalog_path = moved / ".grok-plugin/marketplace.json"
         assert grok_catalog_path.read_bytes() == (ROOT / ".grok-plugin/marketplace.json").read_bytes()
         original_grok_catalog = grok_catalog_path.read_text(encoding="utf-8")
