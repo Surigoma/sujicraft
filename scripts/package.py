@@ -11,6 +11,7 @@ EXPECTED_SKILLS = {
     "engineering-code",
     "engineering-design",
     "engineering-review",
+    "engineering-test-design",
     "plugin-maintenance",
     "ui-design-review",
 }
