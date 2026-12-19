@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "sujicraft",
-      "description": "設計・実装・コミット・レビューを支える7つのSKILL",
+      "description": "設計・実装・テスト設計・コミット・レビューを支える8つのSKILL",
       "category": "development",
       "source": {
         "source": "url",
